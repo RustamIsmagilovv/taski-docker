@@ -25,7 +25,6 @@ services:
   gateway:
     image: rism88/taski_gateway  # Качаем с Docker Hub
     env_file: .env
-
     volumes:
       - static_volume:/staticfiles/
     ports:
